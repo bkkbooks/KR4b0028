@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4b0028/v1
 canonical_location: https://kanripo.org/bkk/KR4b0028/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 張華集二卷
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4b0028_001.yaml, hash: 'sha256:f5b00b72931476ac18edac2acf2b78fdba280eef54721fad39c111bf125aa0ab'}
-  - {seq: 2, filename: KR4b0028_002.yaml, hash: 'sha256:dda345028b1d32b6c974fba97278772b3ff5fb68aed6797a3ecbb95c33feb632'}
-  - {seq: 3, filename: KR4b0028_003.yaml, hash: 'sha256:b1933487c1fe81745612665f168332ccd00eb41106ab025bd07b598f857ec56f'}
+  - {seq: 1, filename: KR4b0028_001.yaml, hash: 'sha256:b9ef0953c336f3ec48566b394f9dd0ba9f63d9b2d89c84639f9e293c923a06e8'}
+  - {seq: 2, filename: KR4b0028_002.yaml, hash: 'sha256:4170d79836bf54c0064a996e4ebb0a1f2a55146f9c1da14dd6710551c9fd9fa6'}
+  - {seq: 3, filename: KR4b0028_003.yaml, hash: 'sha256:0c5dd0eba7a696b3b2fa937e26c060649154f62ef978120b994437da0c8beda2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4b0028_001.markers.yaml, hash: 'sha256:0de8da737ccc7da731dd42507b90320d3e836a4405fb5308f09a5dd7875dd1a2'}
-  - {seq: 2, role: markers, filename: assets/KR4b0028_002.markers.yaml, hash: 'sha256:1db7e14b6c2d8c441e02e3281f8feaddd793216784f6bc90e08057ec764ef302'}
-  - {seq: 3, role: markers, filename: assets/KR4b0028_003.markers.yaml, hash: 'sha256:39ee533424a22d39655a5d76b1267d5c6e1b73fdbda6bcb4a4b700b62b54db1b'}
+  - {seq: 1, role: markers, filename: assets/KR4b0028_001.markers.yaml, hash: 'sha256:c63d21ca64a8bab97441695f6c60d7054596ab1de017f0ba372d74b6f147eb09'}
+  - {seq: 2, role: markers, filename: assets/KR4b0028_002.markers.yaml, hash: 'sha256:0388e50448f9a35059ef413eea2569c7350d9ddb87d21c4f605c544e087a8c5f'}
+  - {seq: 3, role: markers, filename: assets/KR4b0028_003.markers.yaml, hash: 'sha256:52f4cf9249d2a23e22f0e42637b0f458fda189fec5a5fe42fa6509daa8586784'}
 table_of_contents:
 - ref:
     seq: 1
@@ -55,4 +55,7 @@ table_of_contents:
   label: 附錄
   type: section
   level: 1
-hash: sha256:c51427ab505e1b0bae20a0505b59df63a8f4d92ced86dc0651e0137821da9a7f
+hash: sha256:c7f3c91a3c454b3819852d53b9bacbb16fdcec800a17988b09820c0c9cf95ee7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
